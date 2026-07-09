@@ -1,0 +1,1 @@
+package com.knowledgeflow.model; public class Skill extends Entity {private final String category,proficiencyLevel; public Skill(String i,String n,String d,String c,String p){super(i,n,d);category=c;proficiencyLevel=p;} public String getCategory(){return category;} public String getProficiencyLevel(){return proficiencyLevel;}}

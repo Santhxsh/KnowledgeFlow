@@ -1,0 +1,1 @@
+package com.knowledgeflow; import com.knowledgeflow.ui.LoginView; import javax.swing.*; public class Main {public static void main(String[]a){SwingUtilities.invokeLater(()->new LoginView().setVisible(true));}}

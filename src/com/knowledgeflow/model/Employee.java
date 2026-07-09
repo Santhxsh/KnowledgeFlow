@@ -1,0 +1,1 @@
+package com.knowledgeflow.model; public class Employee extends Entity {private final String email,department,role; public Employee(String i,String n,String d,String e,String dep,String r){super(i,n,d);email=e;department=dep;role=r;} public String getEmail(){return email;} public String getDepartment(){return department;} public String getRole(){return role;}}

@@ -1,0 +1,1 @@
+package com.knowledgeflow.model; public class Document extends Entity {private final String fileType,urlOrPath; public Document(String i,String n,String d,String f,String u){super(i,n,d);fileType=f;urlOrPath=u;} public String getFileType(){return fileType;} public String getUrlOrPath(){return urlOrPath;}}

@@ -1,0 +1,1 @@
+package com.knowledgeflow.model; public class Project extends Entity {private final String startDate,endDate,status; public Project(String i,String n,String d,String s,String e,String st){super(i,n,d);startDate=s;endDate=e;status=st;} public String getStartDate(){return startDate;} public String getEndDate(){return endDate;} public String getStatus(){return status;}}
